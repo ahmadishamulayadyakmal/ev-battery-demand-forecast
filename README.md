@@ -1,3 +1,5 @@
+Moved to https://github.com/ahmadishamulayadyakmal/critical-minerals-market/tree/main/ev-battery-demand-forecast
+
 # EV Battery Demand Forecast by Chemistry — What LFP vs NMC Means for Nickel
 
 Can the chemistry of the batteries in electric cars change how much
